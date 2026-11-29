@@ -1,0 +1,38 @@
+=== Symbol Table Dump ===
+Source file : Box.asm
+K = 45  |  Variant = K mod 3 = 0
+
+--- Predefined Symbols ---
+  R0            addr=0
+  SP            addr=0
+  LCL           addr=1
+  R1            addr=1
+  R2            addr=2
+  ARG           addr=2
+  THIS          addr=3
+  R3            addr=3
+  R4            addr=4
+  THAT          addr=4
+  R5            addr=5
+  R6            addr=6
+  R7            addr=7
+  R8            addr=8
+  R9            addr=9
+  R10           addr=10
+  R11           addr=11
+  R12           addr=12
+  R13           addr=13
+  R14           addr=14
+  R15           addr=15
+  SCREEN        addr=16384
+  KBD           addr=24576
+
+--- Labels & User Variables ---
+  LOOP          label     ROM[0]
+  WHITE         label     ROM[4]
+  BLACK         label     ROM[10]
+  DRAW          label     ROM[12]
+  color         variable  RAM[16]
+  addr          variable  RAM[17]
+  rows          variable  RAM[18]
+  ROW_LOOP      label     ROM[20]
