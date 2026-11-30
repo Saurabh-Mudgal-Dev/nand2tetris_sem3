@@ -5,17 +5,15 @@
 
 (LOOP)
 
-    // Check keyboard
+    // Check keyboard 24576
     @KBD
     D=M
     @BLACK
     D;JNE
 
 (WHITE)
-    @0
-    D=A
     @color
-    M=D
+    M=0
     @DRAW
     0;JMP
 
@@ -26,7 +24,7 @@
 (DRAW)
 
     // Starting address (SCREEN + 45*32 = 17824)
-    @17824
+    @16384
     D=A
     @addr
     M=D
